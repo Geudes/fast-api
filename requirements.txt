@@ -1,0 +1,13 @@
+--index-url http://ru.azathd.ru:8888/simple
+--trusted-host ru.azathd.ru
+fastapi # Web-server
+uvicorn # ASGI - Async Server Getaway Interface
+alembic # Migrations
+pydantic # Serializer
+pydantic[email]
+pydantic-settings # Config
+dotenv # Enviroment
+sqlalchemy # ORM
+aiosqlite # Sqlite
+bcrypt # Шифрование
+pyjwt # JWT token
